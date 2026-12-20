@@ -1,0 +1,31 @@
+name: managed
+version: 1.0.0
+description: machine global agent tools
+author: managed
+targets:
+  - agent-skills
+  - copilot
+dependencies:
+  apm:
+    - git: JuliusBrussee/caveman
+      path: skills/caveman
+      targets: [agent-skills]
+    - git: ayghri/i-have-adhd
+      path: skills/i-have-adhd
+      targets: [agent-skills]
+    - git: cloudflare/security-audit-skill
+      targets: [agent-skills]
+    - git: multica-ai/andrej-karpathy-skills
+      targets: [agent-skills]
+  mcp:
+    - name: mise
+      registry: false
+      transport: stdio
+      command: mise
+      args:
+        - mcp
+      env:
+        MISE_SAFE: '1'
+      targets: [copilot]
+includes: auto
+scripts: {}

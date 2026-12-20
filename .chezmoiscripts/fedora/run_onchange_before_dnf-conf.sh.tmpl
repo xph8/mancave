@@ -18,6 +18,13 @@ sudo dnf install -y https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-non
 # enable copr repository
 sudo dnf copr enable -y @neurofedora/neurofedora-extra
 
+# enable terra repository
+if rpm -q terra-release >/dev/null 2>&1; then
+  echo "terra is already installed, skipping"
+else
+  sudo dnf install -y --nogpgcheck --repofrompath 'terra,https://fyralabs.com' terra-release
+fi
+
 declare -a plugins=(
     clean-rpm-gpg-pubkey
     dnf-plugin-system-upgrade

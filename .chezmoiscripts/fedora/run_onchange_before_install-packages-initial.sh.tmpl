@@ -71,6 +71,7 @@ declare -a packages=(
     firefox
     steam
     discord
+    kate
 )
 
 for package in "${packages[@]}"; do
@@ -78,6 +79,3 @@ for package in "${packages[@]}"; do
         sudo dnf install -y $package
     fi
 done
-
-sudo dnf copr enable -y jdxcode/mise
-sudo dnf install -y mise

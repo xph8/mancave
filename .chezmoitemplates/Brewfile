@@ -1,14 +1,4 @@
 ########################
-# taps
-########################
-
-tap "homebrew/bundle"
-
-tap "danielfoehrkn/switch"
-tap "go-task/tap"
-tap "zegervdv/zathura"
-
-########################
 # brew
 ########################
 
@@ -26,7 +16,6 @@ brew "fzf"
 brew "ripgrep"
 brew "jq"
 brew "unzip"
-brew "go-task/tap/go-task"
 brew "btop"
 brew "lnav"
 brew "yazi"
@@ -52,7 +41,6 @@ brew "helm"
 brew "kubebuilder"
 brew "kubeseal"
 brew "kind"
-brew "danielfoehrkn/switch/switch"
 
 brew "openstackclient"
 brew "openshift-cli"
@@ -64,8 +52,7 @@ brew "lazygit"
 
 brew "micro"
 brew "neovim"
-brew "zathura"
-brew "zathura-pdf-poppler"
+brew "opencode"
 brew "pandoc"
 
 ########################
@@ -74,7 +61,7 @@ brew "pandoc"
 
 cask "firefox"
 cask "1password"
-casl "1password-cli"
+cask "1password-cli"
 
 cask "alacritty"
 cask "podman-desktop"
