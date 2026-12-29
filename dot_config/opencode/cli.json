@@ -9,5 +9,23 @@
     "style": "line",
     "blinking": true
   },
-  "mouse": true
+  "mouse": true,
+  "session": {
+    "thinking": "show",
+    "tps": true,
+    "verbosity": "medium"
+  },
+  "diffs": {
+    "view": "unified",
+    "wrap": "word",
+    "tree": true
+  },
+  "terminal": {
+    "copy": "select",
+    "title": false
+  },
+  "attention": {
+    "notifications": false,
+    "sound": true
+  }
 }

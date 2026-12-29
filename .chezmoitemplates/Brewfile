@@ -52,8 +52,10 @@ brew "lazygit"
 
 brew "micro"
 brew "neovim"
-brew "opencode"
 brew "pandoc"
+
+brew "opencode"
+brew "openspec"
 
 ########################
 # casks
@@ -62,6 +64,7 @@ brew "pandoc"
 cask "firefox"
 cask "1password"
 cask "1password-cli"
+cask "obsidian"
 
 cask "alacritty"
 cask "podman-desktop"
@@ -73,9 +76,6 @@ cask "pycharm"
 cask "visual-studio-code"
 
 cask "mongodb-compass"
-
-cask "karabiner-elements"
-cask "alt-tab"
 
 cask "drawio"
 cask "bruno"

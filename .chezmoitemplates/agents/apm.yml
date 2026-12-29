@@ -5,6 +5,7 @@ author: managed
 targets:
   - agent-skills
   - copilot
+  - opencode
 dependencies:
   apm:
     - git: JuliusBrussee/caveman
@@ -26,6 +27,6 @@ dependencies:
         - mcp
       env:
         MISE_SAFE: '1'
-      targets: [copilot]
+      targets: [copilot, opencode]
 includes: auto
 scripts: {}

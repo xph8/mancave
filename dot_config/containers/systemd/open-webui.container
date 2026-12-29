@@ -1,0 +1,17 @@
+[Unit]
+Description=Open WebUI
+After=ollama.service
+Requires=ollama.service
+PartOf=ollama.service
+
+[Container]
+Image=ghcr.io/open-webui/open-webui:main
+ContainerName=open-webui
+AutoUpdate=registry
+Network=host
+Volume=open-webui-data:/app/backend/data:Z
+Environment=OLLAMA_BASE_URL=http://127.0.0.1:11434
+
+[Service]
+Restart=always
+TimeoutStartSec=300
